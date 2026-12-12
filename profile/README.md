@@ -36,14 +36,27 @@ flowchart TD
 
 <p align="center"><em>Every reviewed iteration helps improve the next project.</em></p>
 
-### 🛡️ Our engineering principles
+### 🛡️ What makes our engineering different
 
-| Principle | Approach |
+<table>
+  <tr>
+    <td width="33%" align="center"><h3>🔄 Continuous improvement</h3>Every reviewed iteration enriches our reusable catalog of components, patterns and workflows.</td>
+    <td width="33%" align="center"><h3>🤖 Multi-agent collaboration</h3>Specialized AI agents coordinate tasks across disciplines, working within defined responsibilities.</td>
+    <td width="33%" align="center"><h3>👤 Human-led decisions</h3>People define objectives, validate outcomes and approve critical decisions.</td>
+  </tr>
+</table>
+
+#### 🧰 Additional engineering strengths
+
+| Capability | Approach |
 | :--- | :--- |
-| **Human oversight** | People define objectives, approve critical decisions and review results. |
-| **Controlled autonomy** | Specialized agents operate within explicit permissions and structured workflows. |
-| **Continuous improvement** | Evaluated, approved components and patterns are reused across projects. |
-| **Quality by design** | Modular development, testing, maintainability and user experience. |
+| 🔐 **Controlled autonomy** | Explicit permissions, scoped tools and structured workflows. |
+| 🧩 **Modular architecture** | Reusable components and maintainable, extensible systems. |
+| 🧪 **Quality assurance** | Testing, visual evaluation and iterative refinement. |
+| ☁️ **Cloud-native delivery** | Repeatable deployment workflows and scalable infrastructure. |
+| 🎨 **User-centered design** | Responsive interfaces, accessibility and consistent experiences. |
+| 🔗 **Connected automation** | Integration of business tools, services and engineering workflows. |
+| 📋 **Traceability** | Clear task ownership, progress reporting and evidence-based reviews. |
 
 ---
 

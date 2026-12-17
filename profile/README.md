@@ -1,61 +1,58 @@
+<p align="center">
+  <img src="./bitnexus-avatar.png" width="104" height="104" alt="Bitnexus Lab logo">
+</p>
 <h1 align="center">Bitnexus Lab</h1>
-<p align="center"><strong>Software engineering · Intelligent automation · Human-led AI</strong></p>
-<p align="center">We build digital products and intelligent systems designed to improve with every iteration.</p>
-<p align="center"><a href="https://www.bitnexuslab.com">bitnexuslab.com</a></p>
+<p align="center"><strong>Software Engineering · Applied AI · Cloud Solutions</strong></p>
+<p align="center">We design and build digital products, intelligent automation and scalable cloud systems to help businesses work more efficiently.</p>
+<p align="center"><a href="https://www.bitnexuslab.com"><strong>Explore our services</strong></a></p>
 
 ---
 
-### 🧩 What we build
+### 🧩 How we help businesses
 
 <table>
   <tr>
-    <td width="50%"><strong>🌐 Intelligent Website Builder</strong><br>Adaptive website creation powered by reusable components, design evaluation and continuous feedback.</td>
-    <td width="50%"><strong>⚙️ Business Automation</strong><br>Connected workflows that simplify repetitive processes and integrate business tools.</td>
+    <td width="50%"><strong>🌐 Custom websites & applications</strong><br>Responsive digital products, business platforms and tailored software built around your requirements.</td>
+    <td width="50%"><strong>⚙️ Business automation</strong><br>Connected workflows and API integrations that reduce manual work and simplify operations.</td>
   </tr>
   <tr>
-    <td width="50%"><strong>🤖 Multi-agent Systems</strong><br>Specialized AI agents that collaborate across development, design and operations.</td>
-    <td width="50%"><strong>☁️ Software & Cloud Solutions</strong><br>Custom applications, modular architectures and reliable delivery pipelines.</td>
+    <td width="50%"><strong>🤖 Applied AI & agentic systems</strong><br>AI-powered solutions, specialized agents and intelligent workflows integrated with business tools.</td>
+    <td width="50%"><strong>☁️ Cloud architecture & delivery</strong><br>Modular, scalable infrastructure and repeatable deployment workflows designed for maintainability.</td>
   </tr>
 </table>
 
-### 🔄 A website builder that improves over time
+### 🔗 Human-led, AI-powered engineering
 
-We are developing an AI-assisted website builder that turns requirements into tailored websites using a curated library of layouts, components and design patterns. Each iteration is evaluated for design quality, functionality and responsiveness. Approved improvements enrich the shared catalog, helping future projects start from stronger foundations.
+We coordinate specialized AI agents across research, engineering, design and operations. Our orchestration combines suitable models, tools and workflows with clear responsibilities, automated quality checks and human approval of critical decisions.
 
 ```mermaid
 flowchart TD
-    A["Client requirements"] --> B["GPT · Task orchestration"]
-    B --> C["Design & engineering agents"]
-    C --> D["Build · Test · Evaluate"]
-    D --> E{"Human review"}
-    E -->|Approved| F["Delivery"]
-    E -->|Refine| C
-    E -->|Approved improvements| G["Reusable component catalog"]
-    G --> C
+    A["Business requirements & objectives"] --> B["Bitnexus Lab architecture & orchestration"]
+    B --> C["Engineering"]
+    B --> D["Design & UX"]
+    B --> E["Operations"]
+    B --> R["Research"]
+    C --> F["Build · Test · Evaluate"]
+    D --> F
+    E --> F
+    R --> F
+    F --> G{"Human review"}
+    G -->|Approved| H["Delivery & deployment"]
+    G -->|Refine| B
 ```
 
-<p align="center"><em>Every reviewed iteration helps improve the next project.</em></p>
+### 🧪 Our product development
 
-### 🛡️ What makes our engineering different
+We are developing an intelligent website builder that transforms client requirements into tailored websites using a curated library of layouts, components and design patterns. Approved improvements enrich the shared catalog, helping future projects start from stronger foundations.
 
-<table>
-  <tr>
-    <td width="33%" align="center"><h3>🔄 Continuous improvement</h3>Every reviewed iteration enriches our reusable catalog of components, patterns and workflows.</td>
-    <td width="33%" align="center"><h3>🤖 Multi-agent collaboration</h3>Specialized AI agents coordinate tasks across disciplines, working within defined responsibilities.</td>
-    <td width="33%" align="center"><h3>👤 Human-led decisions</h3>People define objectives, validate outcomes and approve critical decisions.</td>
-  </tr>
-</table>
+### 🛡️ What you can expect
 
-#### 🧰 Additional engineering strengths
-
-| Capability | Approach |
+| Capability | Business value |
 | :--- | :--- |
-| 🔐 **Controlled autonomy** | Explicit permissions, scoped tools and structured workflows. |
-| 🧩 **Modular architecture** | Reusable components and maintainable, extensible systems. |
-| 🧪 **Quality assurance** | Testing, visual evaluation and iterative refinement. |
-| ☁️ **Cloud-native delivery** | Repeatable deployment workflows and scalable infrastructure. |
-| 🎨 **User-centered design** | Responsive interfaces, accessibility and consistent experiences. |
-| 🔗 **Connected automation** | Integration of business tools, services and engineering workflows. |
+| 🔄 **Reusable architecture** | Faster iteration and consistent, maintainable solutions. |
+| 🧪 **Quality assurance** | Automated testing, visual evaluation and iterative refinement. |
+| 🔐 **Controlled autonomy** | Scoped tools, defined responsibilities and human oversight. |
+| ☁️ **Cloud-native delivery** | Repeatable deployments and infrastructure designed to scale. |
 | 📋 **Traceability** | Clear task ownership, progress reporting and evidence-based reviews. |
 
 ---
